@@ -5,6 +5,7 @@
   "scripts": {
     "tauri": "tauri",
     "build": "tauri build",
+    "test": "npm run test:frontend",
     "test:frontend": "node --test test/frontend-diff.test.js test/frontend-shell.test.js test/frontend-workbench.test.js",
     "benchmark:rust": "cargo bench --manifest-path src-tauri/Cargo.toml --bench parser_bench",
     "check:frontend": "npm run test:frontend && node --check src/main.js && node --check src/diff.js && node --check src/samples.js",
